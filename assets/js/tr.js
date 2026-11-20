@@ -76,7 +76,6 @@ window.VELI_TR = {
   "find.diffuserMeta": "Thé İz · Écho d’Anatolia · 100 mL · Dilediğiniz püskül ve süs",
   "find.view": "İncele", "find.view2": "İncele",
   "find.setsTag": "Setler & keşif",
-  "find.hint": "Daha fazla bilgi için ürün görseline dokunun.",  // ★
   "ship.free": "₺1.500 ve üzeri siparişlerde kargo ücretsizdir.",
   "ship.freeShort": "₺1.500 ve üzeri siparişlerde ücretsiz kargo",
   "find.duo": "İkili Kokulu Kese Seti",
