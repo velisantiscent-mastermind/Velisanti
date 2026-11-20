@@ -12,12 +12,12 @@
    把每個商品在 Shopier 的網址貼在引號內即可，所有「Shop」按鈕會自動套用。
    留空時按鈕會先連到 Instagram。 */
 const SHOPIER = {
-  sachet: "",
-  diffuser: "",
-  duo: "",
+  sachet: "https://www.shopier.com/Velisanti/53180430",
+  diffuser: "https://www.shopier.com/Velisanti/53180841",
+  duo: "https://www.shopier.com/Velisanti/53181033",
   trio: "",
-  set: "",
-  discovery: ""
+  set: "https://www.shopier.com/Velisanti/53181222",
+  discovery: "https://www.shopier.com/Velisanti/53181510"
 };
 /* Prices (Turkish lira) ← 原價 was、折扣 off（%）、售價 now。
    沒有折扣就只填 now；now 留空（null）時頁面顯示「Price coming soon」。 */

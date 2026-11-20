@@ -76,10 +76,13 @@ window.VELI_TR = {
   "find.diffuserMeta": "Thé İz · Écho d’Anatolia · 100 mL · Dilediğiniz püskül ve süs",
   "find.view": "İncele", "find.view2": "İncele",
   "find.setsTag": "Setler & keşif",
+  "find.hint": "Daha fazla bilgi için ürün görseline dokunun.",  // ★
+  "ship.free": "₺1.500 ve üzeri siparişlerde kargo ücretsizdir.",
+  "ship.freeShort": "₺1.500 ve üzeri siparişlerde ücretsiz kargo",
   "find.duo": "İkili Kokulu Kese Seti",
   "find.duoTag": "İki koku, keşfedilecek iki hikâye.",
-  "find.duoText": "Gündelik hayatınızın küçük köşeleri için özenle seçilmiş iki kokulu kese. Beş imza kokumuz arasından iki farklı koku seçin.",
-  "find.duoDetails": "<ul><li>5 koku arasından 2 farklı koku seçin</li><li>Her koku yalnızca bir kez seçilebilir</li><li>Koku süresi: açıldıktan sonra yaklaşık 20–40 gün; kullanıma ve yerleşime göre değişir</li></ul>",
+  "find.duoText": "Gündelik hayatınızın küçük köşeleri için özenle seçilmiş iki kokulu kese. Beş imza kokumuz arasından dilediğiniz ikisini seçin.",  // ★
+  "find.duoDetails": "<ul><li>Koku süresi: açıldıktan sonra yaklaşık 20–40 gün; kullanıma ve yerleşime göre değişir</li></ul>",
   "find.trio": "Üçlü Kokulu Kese Seti",
   "find.trioTag": "Üç koku, kişiselleştirmenin daha fazla yolu.",
   "find.trioText": "Kişisel alanlarınıza farklı kokular taşıyan üç kokulu keseden oluşan bir koleksiyon. Beş imza kokumuz arasından üç farklı koku seçin.",
@@ -103,7 +106,7 @@ window.VELI_TR = {
   "find.shipHead": "Kargo & iade",
   "find.shipTag": "Kargo:",
   "find.retTag": "İade:",
-  "find.shipText": "Tüm siparişler Shopier üzerinden güvenle verilir ve ödenir. Kargo ayrıntılarını her ürünün Shopier sayfasında bulabilirsiniz.",   // ★
+  "find.shipText": "Tüm siparişler Shopier üzerinden güvenle verilir ve ödenir. ₺1.500 ve üzeri siparişlerde kargo ücretsizdir.<br>Diğer kargo ayrıntılarını her ürünün Shopier sayfasında bulabilirsiniz.",   // ★
   "find.retText": "Tüm satışlar kesindir. Siparişiniz hasarlı ulaşırsa ya da ürün teslimattan sonraki 14 gün içinde arızalanırsa, sipariş numaranızla birlikte bir fotoğrafı <a href=\"mailto:velisanti.scent@gmail.com\">velisanti.scent@gmail.com</a> adresine gönderin; memnuniyetle yardımcı oluruz.<br>Hangi kokuyu seçeceğinizden emin değil misiniz? <a href=\"sets.html#discovery\">Koku Keşif Seti</a> ile başlamanızı öneririz.",   // ★
   "find.shipLink": "Kargo & İade politikası",
   "sets.back": "Kokunuzu bulun",
@@ -191,7 +194,7 @@ window.VELI_TR = {
   "faq.q4": "Difüzörümü kişiselleştirebilir miyim?",
   "faq.a4": "Evet. Altı püskül renginden birini ve yedi süsten birini seçebilirsiniz. Her püskülün ip rengi sabittir; süs seçimi fiyatı değiştirmez.",
   "faq.q5": "İkili sette aynı kokuyu iki kez seçebilir miyim?",
-  "faq.a5": "Her koku yalnızca bir kez seçilebilir; böylece setinizdeki her kese farklı bir hikâye anlatır.",
+  "faq.a5": "Evet. İki farklı koku ya da aynı kokudan iki adet seçebilirsiniz; tercih tamamen sizin.",  // ★
   "faq.q6": "Difüzörün kokusunu nasıl yoğunlaştırabilirim?",
   "faq.a6": "Daha dolgun bir koku için çubuk ekleyin, daha hafif bir koku için azaltın. Çubukları ters çevirmek kokuyu dilediğiniz zaman tazeler.",
 
