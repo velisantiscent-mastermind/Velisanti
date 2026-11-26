@@ -269,10 +269,14 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; }
 .lang .sep { display: inline-block; width: 1px; height: 13px; margin-inline: 4px; background: currentColor; opacity: .7; } /* a short upright rule between EN and TR */
 
 .menu-toggle { display: none; width: 44px; height: 44px; align-items: center; justify-content: flex-end; }
-.menu-toggle span, .menu-toggle span::before {
+.menu-toggle .menu-toggle__lines, .menu-toggle .menu-toggle__lines::before {
   display: block; width: 26px; height: 1px; background: currentColor; position: relative;
 }
-.menu-toggle span::before { content: ""; position: absolute; top: 7px; width: 18px; }
+.menu-toggle .menu-toggle__lines::before { content: ""; position: absolute; top: 7px; width: 18px; }
+/* a small "Menu" word above the two lines, so the button reads as a menu */
+.menu-toggle { flex-direction: column; align-items: flex-start; justify-content: center; }
+.menu-toggle__label { font-size: .54rem; letter-spacing: .1em; line-height: 1; margin-bottom: 8px; opacity: .7; }
+.menu-toggle .menu-toggle__lines { margin-bottom: 7px; }
 
 .mobile-menu {
   position: fixed; inset: 0; z-index: var(--z-menu);

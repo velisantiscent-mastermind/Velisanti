@@ -25,7 +25,7 @@ const PRICES = {
   sachet:    { was: 650,  off: 20, now: 520 },
   diffuser:  { was: 1500, off: 15, now: 1275 },
   duo:       { was: 1300, off: 25, now: 970 },
-  trio:      { was: 1950, off: 25, now: 1450 },
+  trio:      { was: 1950, off: 35, now: 1265 },   // Trio is paused; planned launch price (user, 2026-11-27)
   set:       { was: 2150, off: 20, now: 1720 },
   discovery: { now: 120 }
 };
@@ -85,7 +85,7 @@ const SCENTS = [
 const UI = {
   en: {
     skip: "Skip to content", origins: "Origins", collections: "Collections", find: "Find your scent",
-    rituals: "Rituals & Notes", menu: "Open menu", close: "Close menu", closeImg: "Close", enlarge: "Enlarge guide", priceSoon: "Price coming soon", priceWas: "Original price", priceNow: "Price", off: "off", lang: "Language",
+    rituals: "Rituals & Notes", menu: "Open menu", menuWord: "Menu", close: "Close menu", closeImg: "Close", enlarge: "Enlarge guide", priceSoon: "Price coming soon", priceWas: "Original price", priceNow: "Price", off: "off", lang: "Language",
     tagline: "Eastern tea origins, translated into scent.", explore: "Explore", connect: "Connect",
     legal: "Information", terms: "Terms of Sale", privacy: "Privacy Policy", shipping: "Shipping & Returns",
     contact: "Contact", city: "Istanbul", collectionLabel: "Collection", available: "Sachet &amp; Reed Diffuser<br>(First Edition)",
@@ -93,7 +93,7 @@ const UI = {
   },
   tr: {
     skip: "İçeriğe geç", origins: "Köken", collections: "Koleksiyonlar", find: "Kokunu Bul",
-    rituals: "Ritüeller & Notlar", menu: "Menüyü aç", close: "Menüyü kapat", closeImg: "Kapat", enlarge: "Rehberi büyüt", priceSoon: "Fiyat yakında", priceWas: "Eski fiyat", priceNow: "Fiyat", off: "indirim", lang: "Dil",
+    rituals: "Ritüeller & Notlar", menu: "Menüyü aç", menuWord: "Menü", close: "Menüyü kapat", closeImg: "Kapat", enlarge: "Rehberi büyüt", priceSoon: "Fiyat yakında", priceWas: "Eski fiyat", priceNow: "Fiyat", off: "indirim", lang: "Dil",
     tagline: "Doğu çay kültüründen, kokuya dönüştü.", explore: "Keşfet", connect: "Bağlantı",
     legal: "Bilgi", terms: "Satış Koşulları", privacy: "Gizlilik Politikası", shipping: "Kargo & İade",
     contact: "İletişim", city: "İstanbul", collectionLabel: "Koleksiyon", available: "Kese &amp; Difüzör<br>(First Edition)",
@@ -129,7 +129,7 @@ function renderHeader() {
         <nav class="nav" aria-label="Primary">${PAGES.map(link).join("")}</nav>
         <div class="header-tools">
           ${langSwitch}
-          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="${t("menu")}"><span></span></button>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="${t("menu")}"><span class="menu-toggle__label" aria-hidden="true">${t("menuWord")}</span><span class="menu-toggle__lines"></span></button>
         </div>
       </div>`;
   }
