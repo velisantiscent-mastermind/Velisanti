@@ -110,6 +110,14 @@ const PAGES = [
 
 let LANG = "en";
 try { LANG = localStorage.getItem("velisanti-lang") === "tr" ? "tr" : "en"; } catch (e) { /* storage blocked */ }
+// ?lang=tr or ?lang=en in the URL (e.g. the QR code on the thank-you cards) wins and is remembered
+try {
+  const urlLang = new URLSearchParams(location.search).get("lang");
+  if (urlLang === "tr" || urlLang === "en") {
+    LANG = urlLang;
+    localStorage.setItem("velisanti-lang", urlLang);
+  }
+} catch (e) { /* ignore */ }
 const t = (k) => (UI[LANG] && UI[LANG][k]) || UI.en[k] || k;
 
 function renderHeader() {

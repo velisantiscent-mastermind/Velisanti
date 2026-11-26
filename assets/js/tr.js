@@ -89,7 +89,7 @@ window.VELI_TR = {
   "find.set": "Kokulu Kese & Difüzör Seti",
   "find.setTag": "Kokuyu gündelik mekânlarınıza taşımanın iki yolu.",
   "find.setText": "Kokulu Kese ve Difüzörün buluştuğu, kokuyu gündelik hayatınızın farklı köşelerine taşımak için tasarlanmış bir set. Her ürün için dilediğiniz kokuyu seçin.",
-  "find.setDetails": "<ul><li>Kokulu Kese: 5 koku arasından 1 seçim</li><li>Difüzör: 2 koku arasından 1 seçim</li><li>Kokulu Kese süresi: açıldıktan sonra yaklaşık 20–45 gün; kullanıma ve yerleşime göre değişir</li><li>Difüzör süresi: açıldıktan sonra yaklaşık 2–3 ay; kullanıma ve yerleşime göre değişir</li></ul>",
+  "find.setDetails": "<ul><li>Kokulu Kese: 5 koku arasından 1 seçim</li><li>Difüzör: 2 koku arasından 1 seçim</li><li>Kokulu Kese süresi: açıldıktan sonra yaklaşık 20–40 gün; kullanıma ve yerleşime göre değişir</li><li>Difüzör süresi: açıldıktan sonra yaklaşık 2–3 ay; kullanıma ve yerleşime göre değişir</li></ul>",
   "find.disc": "Koku Keşif Seti",
   "find.discTag": "VELISANTI dünyasına küçük bir giriş.<br>İmza kokularımızı keşfedin ve size en çok yakışanı bulun.",
   "find.desc": "Set Açıklaması",   // ★
