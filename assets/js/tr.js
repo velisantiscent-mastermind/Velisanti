@@ -76,8 +76,8 @@ window.VELI_TR = {
   "find.diffuserMeta": "Thé İz · Écho d’Anatolia · 100 mL · Dilediğiniz püskül ve süs",
   "find.view": "İncele", "find.view2": "İncele",
   "find.setsTag": "Setler & keşif",
-  "ship.free": "₺1.500 ve üzeri siparişlerde kargo ücretsizdir.",
-  "ship.freeShort": "₺1.500 ve üzeri siparişlerde ücretsiz kargo",
+  "ship.free": "₺1.250 ve üzeri siparişlerde kargo ücretsizdir.",
+  "ship.freeShort": "₺1.250 ve üzeri siparişlerde ücretsiz kargo",
   "find.duo": "İkili Kokulu Kese Seti",
   "find.duoTag": "İki koku, keşfedilecek iki hikâye.",
   "find.duoText": "Gündelik hayatınızın küçük köşeleri için özenle seçilmiş iki kokulu kese. Beş imza kokumuz arasından dilediğiniz ikisini seçin.",  // ★
@@ -104,9 +104,11 @@ window.VELI_TR = {
   "find.collLink": "Koleksiyon hikâyelerini okuyun",
   "find.shipHead": "Kargo & iade",
   "find.shipTag": "Kargo:",
+  "find.retHelp": "Hangi kokuyu seçeceğinizden emin değil misiniz? <a href=\"sets.html#discovery\">Koku Keşif Seti</a> ile başlamanızı öneririz.",
+  "find.shipMore": "Kargo ayrıntıları ve iade koşulları için lütfen Shopier’deki bilgilere göz atın.",   // ★
   "find.retTag": "İade:",
-  "find.shipText": "Tüm siparişler Shopier üzerinden güvenle verilir ve ödenir. ₺1.500 ve üzeri siparişlerde kargo ücretsizdir.<br>Diğer kargo ayrıntılarını her ürünün Shopier sayfasında bulabilirsiniz.",   // ★
-  "find.retText": "Tüm satışlar kesindir. Siparişiniz hasarlı ulaşırsa ya da ürün teslimattan sonraki 14 gün içinde arızalanırsa, sipariş numaranızla birlikte bir fotoğrafı <a href=\"mailto:velisanti.scent@gmail.com\">velisanti.scent@gmail.com</a> adresine gönderin; memnuniyetle yardımcı oluruz.<br>Hangi kokuyu seçeceğinizden emin değil misiniz? <a href=\"sets.html#discovery\">Koku Keşif Seti</a> ile başlamanızı öneririz.",   // ★
+  "find.shipText": "Tüm siparişler Shopier üzerinden güvenle verilir ve ödenir. ₺1.250 ve üzeri siparişlerde kargo ücretsizdir.",
+  "find.retText": "Hijyen ve ürün bütünlüğü gereği, koruyucu ambalajı veya jelatini açılmış ürünler iade edilemez. Kargonuz hasarlı veya akıntılı ulaşırsa, kargo görevlisine tutanak tutturmanızı ve paketi açarken videoya almanızı rica ederiz. Ardından sipariş numaranızla birlikte <a href=\"mailto:velisanti.scent@gmail.com\">velisanti.scent@gmail.com</a> adresine yazabilirsiniz; memnuniyetle yardımcı oluruz.",   // ★
   "find.shipLink": "Kargo & İade politikası",
   "sets.back": "Kokunuzu bulun",
   "sets.shop": "Satın al",                       // ★

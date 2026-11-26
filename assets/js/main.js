@@ -23,10 +23,10 @@ const SHOPIER = {
    沒有折扣就只填 now；now 留空（null）時頁面顯示「Price coming soon」。 */
 const PRICES = {
   sachet:    { was: 650,  off: 20, now: 520 },
-  diffuser:  { was: 1500, off: 20, now: 1200 },
+  diffuser:  { was: 1500, off: 15, now: 1275 },
   duo:       { was: 1300, off: 25, now: 970 },
   trio:      { was: 1950, off: 25, now: 1450 },
-  set:       { was: 2150, off: 25, now: 1600 },
+  set:       { was: 2150, off: 20, now: 1720 },
   discovery: { now: 120 }
 };
 const INSTAGRAM = "https://www.instagram.com/velisanti.scent/";
