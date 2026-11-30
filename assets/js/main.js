@@ -93,7 +93,7 @@ const UI = {
   },
   tr: {
     skip: "İçeriğe geç", origins: "Köken", collections: "Koleksiyonlar", find: "Kokunu Bul",
-    rituals: "Ritüeller & Notlar", menu: "Menüyü aç", menuWord: "Menü", close: "Menüyü kapat", closeImg: "Kapat", enlarge: "Rehberi büyüt", priceSoon: "Fiyat yakında", priceWas: "Eski fiyat", priceNow: "Fiyat", off: "indirim", lang: "Dil",
+    rituals: "Ritüeller & Notlar", menu: "Menüyü aç", menuWord: "Menü", close: "Menüyü kapat", closeImg: "Kapat", enlarge: "Rehberi büyüt", priceSoon: "Fiyat yakında", priceWas: "Eski fiyat", priceNow: "Fiyat", off: "off", lang: "Dil",
     tagline: "Doğu çay kültüründen, kokuya dönüştü.", explore: "Keşfet", connect: "Bağlantı",
     legal: "Bilgi", terms: "Satış Koşulları", privacy: "Gizlilik Politikası", shipping: "Kargo & İade",
     contact: "İletişim", city: "İstanbul", collectionLabel: "Koleksiyon", available: "Kese &amp; Difüzör<br>(First Edition)",
@@ -262,7 +262,7 @@ function renderScents() {
   document.querySelectorAll("[data-scents]").forEach((el) => {
     const filter = el.dataset.scents;
     const variant = el.dataset.variant || "name";
-    const list = SCENTS.filter((s) => filter === "all" || s.collection === filter);
+    const list = SCENTS.filter((s) => filter === "all" || (filter === "diffuser" ? s.diffuser : s.collection === filter));
     el.innerHTML = list.map((s, i) => scentCard(s, variant, i)).join("");
   });
 }

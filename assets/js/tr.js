@@ -100,6 +100,8 @@ window.VELI_TR = {
   "find.details": "Ürün Detayları", "find.details2": "Ürün Detayları", "find.details3": "Ürün Detayları", "find.details4": "Ürün Detayları",
   "find.howto": "Kullanım", "find.care": "Bakım & Saklama", "find.notes": "Önemli Notlar",
   "find.shop": "Shopier’de satın al", "find.shop2": "Shopier’de satın al", "find.shop3": "Shopier’de satın al", "find.shop4": "Shopier’de satın al",
+  "diff.scentsTag": "Mevcut kokular",
+  "find.sachetScents": "(Tüm kokular mevcut)",   // ★
   "find.fiveTag": "Beş koku",
   "find.collLink": "Koleksiyon hikâyelerini okuyun",
   "find.shipHead": "Kargo & iade",
@@ -159,7 +161,7 @@ window.VELI_TR = {
   "diff.discTag": "Koleksiyonu keşfet",
   "diff.discHead": "Beş koku.<br>First Edition difüzör için iki.",
   "diff.careHead": "Detaylar & bakım",
-  "diff.details": "<ul><li>Düşük alkollü bir baz ile formüle edilen koku, zamanla usulca açılarak dengeli ve kalıcı bir deneyim sunar</li><li>Ölçüler: 6 × 6 cm</li><li>Hacim: 100 mL</li><li>Koku süresi: açıldıktan sonra yaklaşık 2–3 ay; kullanıma ve yerleşime göre değişir</li></ul>",
+  "diff.details": "<ul><li>Mevcut kokular: Thé İz · Écho d’Anatolia</li><li>Düşük alkollü bir baz ile formüle edilen koku, zamanla usulca açılarak dengeli ve kalıcı bir deneyim sunar</li><li>Ölçüler: 6 × 6 cm</li><li>Hacim: 100 mL</li><li>Koku süresi: açıldıktan sonra yaklaşık 2–3 ay; kullanıma ve yerleşime göre değişir</li></ul>",
   "diff.how": "Kapağı çıkarın ve çubukları şişeye yerleştirin. Çubuk sayısını dilediğiniz koku yoğunluğuna göre ayarlayın.",
   "diff.guide": "Ritüel rehberinin tamamı",
   "diff.care": "Doğrudan güneş ışığından, ısıdan ve hava akımından uzak, sabit bir yüzeye yerleştirin. Koku sıvısının mobilyalar veya hassas yüzeylerle temasından kaçının.",

@@ -904,3 +904,8 @@ br.m-only { display: none; } /* a line break used on phones only */
 @media (max-width: 640px) {
   .f-ship br.m-only, .f-sec br.m-only { display: inline; }
 }
+
+/* Find your scent: which scents each piece comes in, small between its name and price */
+.f-scents { margin: 6px 0 0; font-style: italic; font-size: .82rem; color: var(--muted); line-height: 1.35; }
+.f-grid .f-scents + .price { margin-top: 16px; } /* the price sits a little lower under the scents line */
+@media (max-width: 640px) { .f-scents { font-size: .74rem; margin-top: 4px; } .f-grid .f-scents + .price { margin-top: 14px; } }
