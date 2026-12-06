@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /check.html
+
+Sitemap: https://velisanti.com/sitemap.xml
