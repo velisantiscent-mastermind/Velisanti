@@ -108,8 +108,9 @@ const PAGES = [
   { key: "rituals", href: "rituals-and-notes.html" }
 ];
 
-let LANG = "en";
-try { LANG = localStorage.getItem("velisanti-lang") === "tr" ? "tr" : "en"; } catch (e) { /* storage blocked */ }
+// Turkish is the default (2026-12-06); English only when chosen (EN button, ?lang=en or velisanti.com/en)
+let LANG = "tr";
+try { LANG = localStorage.getItem("velisanti-lang") === "en" ? "en" : "tr"; } catch (e) { /* storage blocked */ }
 // ?lang=tr or ?lang=en in the URL (e.g. the QR code on the thank-you cards) wins and is remembered
 try {
   const urlLang = new URLSearchParams(location.search).get("lang");
