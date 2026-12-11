@@ -20,11 +20,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Special+Elite&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=202612061400">
-  <link rel="stylesheet" href="assets/css/pages.css?v=202612061400">
+  <link rel="stylesheet" href="assets/css/style.css?v=202612111000">
+  <link rel="stylesheet" href="assets/css/pages.css?v=202612111000">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="assets/js/tr.js?v=202612061400" defer></script>
-  <script src="assets/js/main.js?v=202612061400" defer></script>
+  <script src="assets/js/tr.js?v=202612111000" defer></script>
+  <script src="assets/js/main.js?v=202612111000" defer></script>
 </head>
 <body data-page="home" data-header-tone="light" data-title-key="title.home">
   <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
@@ -33,17 +33,24 @@
   <main id="main">
     <h1 class="visually-hidden">VELISANTI — tea-inspired fragrance, Istanbul</h1>
 
-    <!-- The film opens the page: plays once, then mists over and the line appears -->
-    <section class="act2" aria-label="Film" data-film>
-      <video class="act2__video" src="assets/video/act-two.mp4" muted playsinline preload="auto"
-        aria-label="A sheer curtain drifts aside to reveal a VELISANTI reed diffuser and sachet on an antique desk in warm afternoon light"></video>
-      <div class="act2__grain" aria-hidden="true"></div>
-      <div class="act2__mist" aria-hidden="true"></div>
-      <p class="act2__line" data-i18n="home.filmLine">A quiet trace of tea,<br>carried softly through time.</p>
-      <button class="video-toggle" type="button" data-film-toggle aria-label="Pause video"></button>
+    <!-- First Edition: moved to the top of the page (2026-12-11, user request); the film follows it -->
+    <section class="edition edition--top on-dark" aria-labelledby="edition-title">
+      <div class="hc__clasps" aria-hidden="true"><img src="assets/img/clasp.webp" alt="" width="164" height="240"><img src="assets/img/clasp.webp" alt="" width="164" height="240"><img src="assets/img/clasp.webp" alt="" width="164" height="240"></div>
+      <div class="wrap edition__grid">
+        <div class="edition__media reveal reveal--fade">
+          <figure class="edition__img edition__img--a"><img src="assets/img/edition-bg.webp" alt="Tea poured over a VELISANTI reed diffuser and scented sachet inside a gilded frame" width="1670" height="941" loading="lazy" data-i18n-alt="alt.ritualSet"></figure>
+        </div>
+        <div class="edition__text">
+          <span class="eyebrow reveal" data-i18n="home.edTag">Now available</span>
+          <h2 id="edition-title" class="edition__title reveal" lang="en">First Edition</h2>
+          <p class="edition__lines reveal" data-i18n="home.edLines">Full sachet collection.<br>Selected diffuser scents.<br>A beginning.</p>
+          <p class="edition__more reveal" data-i18n="home.edMore">With customization by your taste, made to be remembered. Make it yours.</p>
+          <a class="link-arrow edition__link reveal" href="find-your-scent.html"><span data-i18n="home.edCta">Find your scent</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
     </section>
 
-    <!-- From here the page is one continuous sheet of paper (see .home-paper), broken only by First Edition -->
+    <!-- From here the page is one continuous sheet of paper (see .home-paper) -->
     <!-- Stillness: the manifesto on paper -->
     <section class="act1" aria-label="Opening">
       <div class="act1__inner">
@@ -69,21 +76,14 @@
       </div>
     </section>
 
-    <!-- First Edition -->
-    <section class="edition on-dark" aria-labelledby="edition-title">
-      <div class="hc__clasps" aria-hidden="true"><img src="assets/img/clasp.webp" alt="" width="164" height="240"><img src="assets/img/clasp.webp" alt="" width="164" height="240"><img src="assets/img/clasp.webp" alt="" width="164" height="240"></div>
-      <div class="wrap edition__grid">
-        <div class="edition__media reveal reveal--fade">
-          <figure class="edition__img edition__img--a"><img src="assets/img/edition-bg.webp" alt="Tea poured over a VELISANTI reed diffuser and scented sachet inside a gilded frame" width="1670" height="941" loading="lazy" data-i18n-alt="alt.ritualSet"></figure>
-        </div>
-        <div class="edition__text">
-          <span class="eyebrow reveal" data-i18n="home.edTag">Now available</span>
-          <h2 id="edition-title" class="edition__title reveal" lang="en">First Edition</h2>
-          <p class="edition__lines reveal" data-i18n="home.edLines">Full sachet collection.<br>Selected diffuser scents.<br>A beginning.</p>
-          <p class="edition__more reveal" data-i18n="home.edMore">With customization by your taste, made to be remembered. Make it yours.</p>
-          <a class="link-arrow edition__link reveal" href="find-your-scent.html"><span data-i18n="home.edCta">Find your scent</span> <span class="arrow" aria-hidden="true">→</span></a>
-        </div>
-      </div>
+    <!-- The film (below Tea, Reimagined since 2026-12-11): plays once when it scrolls into view, then mists over and the line appears -->
+    <section class="act2" aria-label="Film" data-film>
+      <video class="act2__video" src="assets/video/act-two.mp4" muted playsinline preload="auto"
+        aria-label="A sheer curtain drifts aside to reveal a VELISANTI reed diffuser and sachet on an antique desk in warm afternoon light"></video>
+      <div class="act2__grain" aria-hidden="true"></div>
+      <div class="act2__mist" aria-hidden="true"></div>
+      <p class="act2__line" data-i18n="home.filmLine">A quiet trace of tea,<br>carried softly through time.</p>
+      <button class="video-toggle" type="button" data-film-toggle aria-label="Pause video"></button>
     </section>
 
     <!-- Collections -->

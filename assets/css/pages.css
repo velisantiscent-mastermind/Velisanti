@@ -909,3 +909,14 @@ br.m-only { display: none; } /* a line break used on phones only */
 .f-scents { margin: 6px 0 0; font-style: italic; font-size: .82rem; color: var(--muted); line-height: 1.35; }
 .f-grid .f-scents + .price { margin-top: 16px; } /* the price sits a little lower under the scents line */
 @media (max-width: 640px) { .f-scents { font-size: .74rem; margin-top: 4px; } .f-grid .f-scents + .price { margin-top: 14px; } }
+
+/* Home: First Edition at the very top (2026-12-11). No clasps (there is no paper above it);
+   the header sits on a strip of the section's dark colour, and the photo starts below it. */
+.edition--top > .hc__clasps { display: none; }
+@media (min-width: 861px) {
+  .edition--top { box-sizing: content-box; padding-top: var(--header-h); }
+  .edition--top::before, .edition--top::after { top: var(--header-h); }
+}
+@media (max-width: 860px) {
+  .edition--top { padding-top: calc(var(--header-h) + 40px); }
+}
