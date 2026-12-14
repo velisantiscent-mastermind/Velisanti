@@ -32,7 +32,7 @@ const PRICES = {
 const INSTAGRAM = "https://www.instagram.com/velisanti.scent/";
 /* Meta Pixel ← 貼上 Events Manager 的資料集（Pixel）ID，例如 "123456789012345"。
    留空時不載入任何 Meta 程式碼。追蹤：每頁 PageView；按 Shop 按鈕時送 InitiateCheckout（Shopier 結帳在別的網域，追不到實際付款）。 */
-const META_PIXEL_ID = "1165562946019708";
+const META_PIXEL_ID = "1122383307500685";
 if (META_PIXEL_ID) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
