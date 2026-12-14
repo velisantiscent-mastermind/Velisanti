@@ -13,6 +13,7 @@ window.VELI_TR = {
   "title.sachet": "Kokulu Kese — VELISANTI",
   "title.diffuser": "Difüzör — VELISANTI",
   "title.rituals": "Ritüeller & Notlar — VELISANTI",
+  "title.privacy": "Gizlilik Politikası — VELISANTI",
   "ui.skip": "İçeriğe geç",
 
   /* HOME */
@@ -237,5 +238,26 @@ window.VELI_TR = {
   "alt.charm": "Yedi süs: Papatya, Sedef Kelebek, Mint Yeşili Kelebek, Altın Deniz Kabuğu, Yıldız, Nazar Boncuğu, Damla Nazar",
   "alt.guide1": "Difüzör rehberi: 01 aç, 02 çubukları yerleştir, 03 konumlandır.",
   "alt.guide2": "Difüzör rehberi: koku yoğunluğunu 3, 4 veya 5 çubukla ayarlayın; kokuyu tazelemek için çubukları çevirin.",
-  "alt.guide3": "Kokulu kese rehberi: yerleştirme, kokuyu tazeleme, bakım ve önlemler."
+  "alt.guide3": "Kokulu kese rehberi: yerleştirme, kokuyu tazeleme, bakım ve önlemler.",
+
+  /* PRIVACY (KVKK aydınlatma metni) — 草稿翻譯，請母語者校對 */
+  "privacy.title": "Gizlilik Politikası",
+  "privacy.updated": "Son güncelleme: 14 Aralık 2026",
+  "privacy.whoHead": "Biz kimiz",
+  "privacy.who": "VELISANTI, İstanbul merkezli bir koku markasıdır. Bu politika, velisanti.com ve siparişlerimiz aracılığıyla hangi kişisel verileri topladığımızı, bunları neden kullandığımızı ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamındaki haklarınızı açıklar. İletişim: <a href=\"mailto:velisanti.scent@gmail.com\">velisanti.scent@gmail.com</a>",
+  "privacy.siteHead": "Web sitemizi ziyaret ettiğinizde",
+  "privacy.site": "Web sitemizde üyelik, form veya bülten kaydı yoktur; burada adınızı veya iletişim bilgilerinizi istemiyoruz. Dil tercihiniz (EN/TR) yalnızca kendi tarayıcınızda saklanır. Yazı tiplerimiz Google Fonts üzerinden yüklenir; bu nedenle tarayıcınız Google sunucularına bağlanır.",
+  "privacy.pixelHead": "Meta Pikseli (Facebook &amp; Instagram)",
+  "privacy.pixel": "Reklamlarımızın performansını ölçmek ve reklamlarımızı ilgilenebilecek kişilere göstermek için Meta Platforms'un (Facebook ve Instagram) ölçüm aracı olan Meta Pikseli'ni kullanıyoruz. Sitemizi ziyaret ettiğinizde Piksel; görüntülediğiniz sayfaları, “Satın al” düğmelerine tıklamalarınızı, tarayıcı ve cihaz bilgilerinizi, IP adresinizi ve bir çerez tanımlayıcısını toplayabilir. Bu veriler, Türkiye dışındaki sunucular dahil olmak üzere, Meta tarafından kendi gizlilik politikasına göre işlenir. Piksel aracılığıyla kim olduğunuzu göremeyiz; yalnızca toplu istatistikleri görürüz.",
+  "privacy.pixelOpt": "Çerezleri tarayıcı ayarlarınızdan engelleyebilir veya silebilir, reklamların size nasıl gösterileceğini Facebook ya da Instagram hesabınızdaki “Reklam tercihleri” bölümünden yönetebilirsiniz.",
+  "privacy.orderHead": "Sipariş verdiğinizde",
+  "privacy.order": "Tüm siparişler ve ödemeler Shopier üzerinden yapılır. Kart bilgileriniz Shopier'e girilir ve bize hiçbir zaman ulaşmaz. Siparişinizi hazırlayıp teslim edebilmek için Shopier'den adınızı, teslimat adresinizi, telefon numaranızı, e-posta adresinizi ve sipariş bilgilerinizi alırız; teslimat bilgilerini kargo firmasıyla (örneğin Yurtiçi Kargo, MNG veya PTT) paylaşırız. Shopier, verilerinizi kendi gizlilik politikasına göre işler.",
+  "privacy.contactHead": "Bize yazdığınızda",
+  "privacy.contact": "Bize e-posta veya Instagram mesajı ile yazdığınızda, yazışmayı yalnızca size yanıt vermek ve siparişinizle ilgili yardımcı olmak için saklarız.",
+  "privacy.keepHead": "Ne kadar süre saklıyoruz",
+  "privacy.keep": "Sipariş kayıtlarını Türk ticaret ve vergi mevzuatının öngördüğü süre boyunca, diğer verileri ise yalnızca yukarıdaki amaçlar için gerekli olduğu sürece saklarız. Kişisel verilerinizi asla satmayız.",
+  "privacy.rightsHead": "Haklarınız",
+  "privacy.rights": "KVKK'nın 11. maddesi uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini ya da yok edilmesini isteme, münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz. Taleplerinizi <a href=\"mailto:velisanti.scent@gmail.com\">velisanti.scent@gmail.com</a> adresine iletebilirsiniz; en geç 30 gün içinde yanıt veririz.",
+  "privacy.changesHead": "Bu politikadaki değişiklikler",
+  "privacy.changes": "Bu politikayı zaman zaman güncelleyebiliriz. En güncel sürümün tarihi bu sayfanın başında yer alır."
 };

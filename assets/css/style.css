@@ -448,3 +448,7 @@ a:hover .media--zoom img, .media--zoom:hover img { transform: scale(1.04); }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 96px); align-items: center; }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
 .mt-s { margin-top: 16px; } .mt-m { margin-top: 32px; } .mt-l { margin-top: 56px; }
+
+/* Footer: privacy policy link under the copyright line (2026-12-14) */
+.footer-sign .footer-legal { margin-top: 6px; font-family: var(--font-display); text-transform: uppercase; font-size: .56rem; letter-spacing: .22em; color: var(--on-dark-muted); text-decoration: underline; text-underline-offset: 3px; }
+.footer-sign .footer-legal:hover { color: var(--beige); }

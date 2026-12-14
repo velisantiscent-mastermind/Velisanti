@@ -30,6 +30,23 @@ const PRICES = {
   discovery: { now: 120 }
 };
 const INSTAGRAM = "https://www.instagram.com/velisanti.scent/";
+/* Meta Pixel ← 貼上 Events Manager 的資料集（Pixel）ID，例如 "123456789012345"。
+   留空時不載入任何 Meta 程式碼。追蹤：每頁 PageView；按 Shop 按鈕時送 InitiateCheckout（Shopier 結帳在別的網域，追不到實際付款）。 */
+const META_PIXEL_ID = "1165562946019708";
+if (META_PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq("init", META_PIXEL_ID);
+  fbq("track", "PageView");
+}
+function trackShopClick(key) {
+  if (!META_PIXEL_ID || typeof fbq !== "function") return;
+  const p = PRICES[key] || {};
+  fbq("track", "InitiateCheckout", { content_ids: [key], content_type: "product", value: p.now || 0, currency: "TRY", num_items: 1 });
+}
 /* Footer icons. Email: fill in to make the envelope a mailto: link (until then it opens the contact section).
    TikTok / Facebook: paste the profile URL and the icon appears automatically. */
 const EMAIL = "velisanti.scent@gmail.com";
@@ -187,7 +204,7 @@ function renderFooter() {
         <!-- Information (terms, privacy, shipping) is left out until the legal pages are ready -->
         <div class="footer-side">
           <ul class="footer-social">${socialLinks()}</ul>
-          <p class="footer-sign"><span class="sig">Scented Memories.</span><span class="copy">© 2026 VELISANTI</span></p>
+          <p class="footer-sign"><span class="sig">Scented Memories.</span><span class="copy">© 2026 VELISANTI</span><a class="footer-legal" href="privacy.html">${t("privacy")}</a></p>
         </div>
       </div>
     </div>`;
@@ -295,6 +312,7 @@ function applyShopLinks() {
     a.href = url || INSTAGRAM;
     a.target = "_blank";
     a.rel = "noopener";
+    if (url) a.addEventListener("click", () => trackShopClick(a.dataset.shop));
   });
   document.querySelectorAll("[data-legal]").forEach((a) => {
     a.addEventListener("click", (e) => e.preventDefault());

@@ -920,3 +920,11 @@ br.m-only { display: none; } /* a line break used on phones only */
 @media (max-width: 860px) {
   .edition--top { padding-top: calc(var(--header-h) + 40px); }
 }
+
+/* Privacy policy (privacy.html): plain reading text */
+.legal { max-width: 46em; }
+.legal h2 { font-family: var(--font-display); font-weight: 400; font-size: .82rem; letter-spacing: .18em; text-transform: uppercase; margin: 2.4em 0 .8em; }
+.legal h2:first-child { margin-top: 0; }
+.legal p { line-height: 1.7; }
+.legal p + p { margin-top: 1em; }
+.legal a { text-decoration: underline; text-underline-offset: 3px; }
