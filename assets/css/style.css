@@ -22,7 +22,9 @@
   --font-text: "Lora", Georgia, "Times New Roman", serif;
   --gutter: clamp(16px, 4vw, 56px);
   --max: 1440px;
-  --header-h: 60px;
+  --bar-h: 60px;               /* the header bar itself */
+  --promo-h: 0px;              /* New Year free-shipping bar above it (see .promo-bar) */
+  --header-h: calc(var(--bar-h) + var(--promo-h));  /* everything fixed at the top */
 
   --ease-out: cubic-bezier(.22, .61, .36, 1);
   --dur-sm: 200ms;
@@ -212,12 +214,43 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; }
 .link-arrow .arrow { transition: transform var(--dur-sm) var(--ease-out); }
 .link-arrow:hover .arrow { transform: translateX(6px); }
 
+/* ---------- New Year free-shipping bar (2026-12-23 → 28 Dec) ----------
+   Fixed above the header; main.js adds it and html.has-promo, and drops both after the end date. */
+html.has-promo { --promo-h: 40px; }
+@media (max-width: 560px) { html.has-promo { --promo-h: 38px; } }
+.promo-bar {
+  position: fixed; inset: 0 0 auto 0; z-index: 45; height: var(--promo-h);
+  display: flex; align-items: center; justify-content: center;
+  padding-inline: var(--gutter); overflow: hidden;
+  background: var(--olive); color: var(--beige-soft);
+  font-family: var(--font-text); font-size: .9rem; letter-spacing: .02em; line-height: 1;
+  white-space: nowrap;
+}
+.promo-bar__inner { display: inline-flex; align-items: center; gap: 12px; }
+.promo-bar__icon { display: inline-flex; color: #E2C995; }
+.promo-bar__lead { font-style: italic; }
+/* the pale-gold tag carries the offer */
+.promo-bar__tag {
+  display: inline-block; background: var(--foil); color: var(--olive-ink);
+  font-weight: 600; font-size: .88rem; letter-spacing: .02em;
+  padding: 6px 12px; border-radius: 2px;
+}
+.promo-bar__cta { font-style: italic; border-bottom: 1px solid currentColor; padding-bottom: 2px; margin-left: 4px; }
+.promo-bar:hover .promo-bar__cta { opacity: .8; }
+@media (max-width: 900px) { .promo-bar__cta { display: none; } }
+@media (max-width: 560px) {
+  .promo-bar { padding-inline: 10px; font-size: .82rem; }
+  .promo-bar__inner { gap: 8px; }
+  .promo-bar__tag { font-size: .72rem; padding: 5px 9px; }
+}
+@media (max-width: 360px) { .promo-bar__icon { display: none; } }
+
 /* ---------- Header ---------- */
 /* Wordmark left · nav centred · language right.
    Transparent over the first screen; the light-paper bar fades in once the page scrolls. */
 .site-header {
-  position: fixed; inset: 0 0 auto 0; z-index: var(--z-header);
-  height: var(--header-h);
+  position: fixed; inset: 0 0 auto 0; top: var(--promo-h); z-index: var(--z-header);
+  height: var(--bar-h);
   color: var(--olive);
   background: transparent;
   border-bottom: 1px solid transparent;

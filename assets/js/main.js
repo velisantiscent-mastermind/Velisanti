@@ -235,11 +235,62 @@ function applyLanguage() {
   }
 }
 
+/* ---------- 4b. New Year free-shipping bar (2026-12-23) ----------
+   Shows on every page until 28 Dec 23:59 Istanbul time (the end of the first ad wave), then switches itself off.
+   Shopier's free-shipping minimum was lowered to 1 TL for the same period: set it back to 1.250 TL after.
+   Preview: ?promo shows the bar even after the end date. */
+const PROMO_END = Date.parse("2026-12-29T00:00:00+03:00");
+const PROMO_ON = Date.now() < PROMO_END || (() => { try { return new URLSearchParams(location.search).has("promo"); } catch (e) { return false; } })();
+const PROMO_TEXT = {
+  en: { lead: "New Year special", tag: "Free shipping", until: "until 28.12", cta: "Shop now" },
+  tr: { lead: "Yılbaşına özel", tag: "Ücretsiz kargo", until: "28.12'ye kadar", cta: "Keşfet" }
+};
+// shipping lines on the product pages say the same thing while the offer runs
+const PROMO_SHIP = {
+  en: { "ship.freeShort": "New Year special · Free shipping on all orders",
+        "ship.free": "New Year special: every order ships free until 28.12.",
+        "find.shipText": "All orders are placed and paid securely through Shopier. New Year special: every order ships free until 28.12." },
+  tr: { "ship.freeShort": "Yılbaşına özel · Tüm siparişlerde ücretsiz kargo",
+        "ship.free": "Yılbaşına özel: 28.12'ye kadar tüm siparişlerde kargo ücretsizdir.",
+        "find.shipText": "Tüm siparişler Shopier üzerinden güvenle verilir ve ödenir. Yılbaşına özel: 28.12'ye kadar tüm siparişlerde kargo ücretsizdir." }
+};
+const GIFT_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="9" width="17" height="11.5" rx="1"/><path d="M2.5 9h19v-3h-19zM12 6v14.5M12 6c-1.5-3-5-3.4-5-1.2C7 6 9.5 6 12 6zm0 0c1.5-3 5-3.4 5-1.2C17 6 14.5 6 12 6z"/></svg>';
+
+function renderPromo() {
+  let bar = document.querySelector(".promo-bar");
+  if (!PROMO_ON) { if (bar) bar.remove(); document.documentElement.classList.remove("has-promo"); return; }
+  const p = PROMO_TEXT[LANG] || PROMO_TEXT.en;
+  if (!bar) {
+    bar = document.createElement("a");
+    const skip = document.querySelector(".skip-link");
+    if (skip) skip.after(bar); else document.body.prepend(bar);
+  }
+  bar.className = "promo-bar";
+  bar.href = "find-your-scent.html";
+  bar.innerHTML = `
+    <span class="promo-bar__inner">
+      <span class="promo-bar__icon">${GIFT_ICON}</span>
+      <span class="promo-bar__lead">${p.lead}</span>
+      <span class="promo-bar__tag">${p.tag}</span>
+      <span class="promo-bar__until">${p.until}</span>
+      <span class="promo-bar__cta">${p.cta} <span aria-hidden="true">→</span></span>
+    </span>`;
+  document.documentElement.classList.add("has-promo");
+}
+
+function applyPromoText() {
+  if (!PROMO_ON) return;
+  const lines = PROMO_SHIP[LANG] || PROMO_SHIP.en;
+  Object.keys(lines).forEach((key) => {
+    document.querySelectorAll(`[data-i18n="${key}"]`).forEach((el) => { el.innerHTML = lines[key]; });
+  });
+}
+
 function setLanguage(lang) {
   LANG = lang;
   try { localStorage.setItem("velisanti-lang", lang); } catch (e) { /* ignore */ }
-  renderHeader(); renderFooter(); bindHeader();
-  applyLanguage(); renderScents(); renderPrices(); applyShopLinks(); observeReveals();
+  renderPromo(); renderHeader(); renderFooter(); bindHeader();
+  applyLanguage(); applyPromoText(); renderScents(); renderPrices(); applyShopLinks(); observeReveals();
 }
 
 /* ---------- 5. Scent rendering ---------- */
@@ -524,7 +575,7 @@ if (new URLSearchParams(location.search).has("fullpage")) {
   document.documentElement.classList.remove("js");
 }
 document.addEventListener("DOMContentLoaded", () => {
-  renderHeader(); renderFooter(); bindHeader();
-  applyLanguage(); renderScents(); renderPrices(); applyShopLinks();
+  renderPromo(); renderHeader(); renderFooter(); bindHeader();
+  applyLanguage(); applyPromoText(); renderScents(); renderPrices(); applyShopLinks();
   observeReveals(); bindFilm(); bindTabs(); bindZoom();
 });
